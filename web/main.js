@@ -1,4 +1,4 @@
-import init, { Engine } from './pkg/engine.js';
+import init, { Engine } from './pkg/machine_state.js';
 
 const SAMPLE_RATE = 60; // DeviceMotion 约 60Hz
 let engine = null;
